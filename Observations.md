@@ -1,6 +1,6 @@
 The dataset seems to be following Classical Nahuatl orthography.
 
-Because of the ortographic discrepancies between authors, we should probably use a Soundex-esque phonetic conversion system.
+Because of the orthographic discrepancies between authors, we should probably use a Soundex-esque phonetic conversion system.
 
 A good first approach could be taking the conventions in:
 https://mexico.sil.org/language_culture/aztec/notes-on-nahuatl-orthography
