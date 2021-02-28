@@ -1,4 +1,4 @@
-The dataset seems to be following Classical Cahuatl orthography.
+The dataset seems to be following Classical Nahuatl orthography.
 
 Because of the ortographic discrepancies between authors, we should probably use a Soundex-esque phonetic conversion system.
 
