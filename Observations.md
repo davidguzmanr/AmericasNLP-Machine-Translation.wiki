@@ -1,0 +1,20 @@
+The dataset seems to be following Classical Cahuatl orthography.
+
+Because of the ortographic discrepancies between authors, we should probably use a Soundex-esque phonetic conversion system.
+
+A good first approach could be taking the conventions in:
+https://mexico.sil.org/language_culture/aztec/notes-on-nahuatl-orthography
+
+Some notes about our development dataset:
+
+* Length in vowels is NOT considered. This means that for any extra corpora used, we must assure to preprocess special vowels (for example, ā -> a).
+* w only seems to appear in non-English words in kwakwaltsin. hu and uh are more common forms of this consonant.
+* B and v are present only in loanwords.
+* y -> both y and i present.
+* s is ONLY written as z. S is present in loanwords only.
+* Saltillos are present.
+* Punctuation is present as: Suspensive points, commas, interrogation symbols, names (I'll Fly). Period use is inconsistent (should probably exclude them).
+
+Idea for the preprocessing algorithm:
+* For each token, first decide whether to exclude it or not if it looks like a loanword (Bill Gates, lasaña, "Blacc Eyed Pea"). (Maybe a RNN could be used for this purpose).
+* 
